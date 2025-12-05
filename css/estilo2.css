@@ -1,0 +1,239 @@
+/* IMPORTANTE: Importamos fuentes legibles para datos y decorativas para títulos */
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;700&family=Courgette&family=Open+Sans:wght@400;600&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; /* Esto evita que los bordes rompan el diseño */
+}
+
+body {
+    /* Fondo suavizado para que no canse la vista */
+    background: linear-gradient(135deg, #e0f7fa 0%, #80deea 100%);
+    font-family: 'Open Sans', sans-serif; /* Fuente base muy legible */
+    min-height: 100vh;
+}
+
+/* --- NUEVA BARRA DE NAVEGACIÓN --- */
+.navbar {
+    background-color: #0b5345; /* Verde oscuro institucional elegante */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-family: 'Courgette', cursive;
+    font-size: 24px;
+}
+
+.nav-logo img {
+    height: 40px;
+    margin-right: 10px;
+    filter: brightness(0) invert(1); /* Vuelve el logo blanco para que contraste */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #e8f8f5;
+    font-family: 'Alexandria', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links li a:hover {
+    color: #48c9b0; /* Color menta al pasar el mouse */
+    border-bottom: 2px solid #48c9b0;
+}
+
+.nav-home {
+    background-color: #117864;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.contenido {
+    width: 90%;
+    max-width: 1000px; /* Un poco más ancho para monitores modernos */
+    margin: 40px auto;
+    padding: 40px;
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 15px;
+    /* Sombra moderna y suave (Glassmorphism sutil) */
+    box-shadow: 0 10px 30px rgba(0, 77, 64, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* --- TIPOGRAFÍA Y TÍTULOS --- */
+.titulo {
+    font-family: 'Courgette', cursive; /* Mantenemos tu estilo artístico aquí */
+    font-size: 42px;
+    color: #0b5345;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.titulo3 {
+    text-align: center; /* Centrado se ve mejor */
+    font-family: 'Alexandria', sans-serif;
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.subtitulos {
+    font-weight: bolder;
+    color: #145a32;
+    font-family: 'Alexandria', sans-serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #a2d9ce;
+    display: inline-block;
+}
+
+/* --- FORMULARIOS E INPUTS (EL CAMBIO GRANDE) --- */
+.recetario {
+    /* Centramos el formulario */
+    display: flex;
+    justify-content: center;
+    background: none; /* Quitamos el fondo azul feo del contenedor */
+    padding: 0;
+    margin: 0;
+}
+
+.bonis {
+    width: 100%;
+}
+
+fieldset {
+    border: 2px solid #a9dfbf; /* Borde verde suave */
+    border-radius: 10px;
+    padding: 25px;
+    background-color: #fbfcfc;
+    width: 100%;
+    margin: auto;
+}
+
+legend.rec {
+    font-family: 'Courgette', cursive;
+    color: #117864;
+    font-size: 22px;
+    padding: 0 10px;
+}
+
+label {
+    display: block; /* Etiquetas arriba del input */
+    text-align: left;
+    margin-bottom: 5px;
+    color: #2e4053;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* INPUTS PULIDOS */
+.inputt {
+    width: 100%; /* Ocupan todo el ancho disponible */
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px; /* Bordes redondeados */
+    background-color: #fff;
+    font-family: 'Open Sans', sans-serif; /* LETRA LEGIBLE */
+    font-size: 16px;
+    color: #333;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.inputt:focus {
+    border-color: #1abc9c; /* Se pone verde al escribir */
+    box-shadow: 0 0 8px rgba(26, 188, 156, 0.2);
+}
+
+textarea.inputt {
+    resize: vertical; /* Permite cambiar tamaño solo verticalmente */
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(11, 83, 69, 0.75), rgba(0, 0, 0, 0));
+    margin: 20px 0;
+}
+
+/* --- BOTONES --- */
+.btn {
+    padding: 12px 40px;
+    border: none;
+    border-radius: 30px; /* Botones pastilla */
+    color: white;
+    font-family: 'Alexandria', sans-serif;
+    font-weight: bold;
+    background-image: linear-gradient(to right, #117864, #1abc9c);
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(17, 120, 100, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    transform: translateY(-2px); /* Se levanta un poco */
+    box-shadow: 0 6px 20px rgba(17, 120, 100, 0.4);
+    background-image: linear-gradient(to right, #0e6655, #148f77);
+}
+
+/* --- TABLAS (Para Medicos.html) --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+table th {
+    background-color: #117864;
+    color: white;
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+table tr:hover {
+    background-color: #e8f8f5;
+}
+
+/* --- IMÁGENES --- */
+.img {
+    border-radius: 50%; /* Logo circular se ve más moderno */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}

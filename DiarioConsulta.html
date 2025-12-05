@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Clinica Celica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/icono.png">
+    <link rel="stylesheet" type="text/css" href="css/estilo2.css">
+</head>
+
+<body>
+    <br>
+    <div class="contenido">
+        <img class="img" src="img/logo.png" width="200" alt="logo">
+        <p class="titulo">DIARIO DE CONSULTAS</p>
+        <p class="titulo3">Informacion Sobre Los Paciente Consultados En El Dia</p>
+        <div class="recetario">
+            <div class="bonis">
+                <fieldset>
+                    <legend class="rec">Diario T</legend>
+                    <form class="rec" action="" method="GET">
+                        <label>Id del empleado</label>
+                        <input class="inputt" type="text" placeholder="2452" name="idempleado" required>
+                        <br><br>
+                        <hr>
+                        <br>
+                        <label>Expediente</label>
+                        <input class="inputt" type="text" placeholder="4510" name="expediente" required>
+                        <br><br>
+                        <label>Motivo consulta</label>
+                        <br>
+                        <textarea rows="4" cols="50" class="inputt" placeholder="Tos cronica" name="motivo" required></textarea>
+                        <br><br>
+                        <hr>
+                        <br>
+                        <label>Nombre</label>
+                        <input class="inputt" type="text" placeholder="Juan" name="nombre" required>
+                        <br><br>
+                        <label>Apellidos</label>
+                        <input class="inputt" type="text" placeholder="Perez" name="apellidos" required>
+                        <br><br>
+                        <hr>
+                        <br>
+                        <label>Direccion</label>
+                        <input class="inputt" type="text" placeholder="Americo Flores" name="direccion" required>
+                        <br><br>
+                        <label>Telefono</label>
+                        <input class="inputt" type="tel" placeholder="8341112233" name="telefono" required>
+                        <br><br>
+                        <hr>
+                        <br>
+                        <label>Sexo</label>
+                        <br><br>
+                        <label>
+                            <input type="radio" id="sexo" name="sexo" value="Femenino" required>
+                            Femenino
+                        </label>
+                        <label>
+                            <input type="radio" id="sexo" name="sexo" value="Masculino" required checked>
+                            Masculino
+                        </label>
+                        <br><br>
+                        <hr>
+                        <br>
+                        <label>CURP</label>
+                        <input class="inputt" type="text" placeholder="AMCJ010203MTSGGGE4" name="curp" required>
+                        <br><br>
+                        <label>Edad</label>
+                        <input class="inputt" type="text" placeholder="Ingrese su edad" name="edad" required>
+                        <br><br>
+                        <hr>
+                        <br>
+                        <label>Fecha</label>
+                        <input class="inputt" type="date" placeholder="12712/2025" name="fecha" required>
+                    </form>
+                </fieldset>
+                <br>
+                <!--Parte en la que se envia el formulario-->
+                <a href=""></a><input class="btn" type="submit" value="Registrar"></a>
+                <br><br>
+            </div>
+        </div>
+        <div class="descripcion">
+            <a href="menuPrincipal.html"> <input class="btn" type="submit" value="Cancelar"></a>
+        </div>
+    </div>
+    <br><br>
+</body>
+
+</html>

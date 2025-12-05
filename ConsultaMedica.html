@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Clínica Celica - Consulta Médica</title>
+    <link rel="icon" type="image/png" href="img/icono.png">
+    <link rel="stylesheet" type="text/css" href="css/estilo2.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-logo"><img src="img/icono.png" alt="Logo"><span>Clinica Celica</span></div>
+        <ul class="nav-links">
+            <li><a href="pacientes.html">Pacientes</a></li>
+            <li><a href="Medicos.html">Médicos</a></li>
+            <li><a href="ConsultaMedica.html">Consulta Médica</a></li>
+            <li><a href="ConsultaGeneral.html">Consulta General</a></li>
+            <li><a href="DiarioConsulta.html">Diario</a></li>
+            <li><a href="menuPrincipal.html" class="nav-home">🏠 Inicio</a></li>
+        </ul>
+    </nav>
+
+    <div class="contenido">
+        <p class="titulo">CONSULTA MÉDICA</p>
+        <p class="titulo3">Información sobre el Paciente: Diagnóstico</p>
+
+        <form action="" method="GET"> <fieldset>
+                <legend class="rec">Reporte de Diagnóstico</legend>
+                
+                <label>ID del Médico</label>
+                <input class="inputt" type="text" placeholder="Ej. 2452" name="idempleado" required>
+                
+                <hr>
+                
+                <label>Expediente</label>
+                <input class="inputt" type="text" placeholder="Ej. 4510" name="expediente" required>
+                
+                <label>Nombre</label>
+                <input class="inputt" type="text" placeholder="Nombre(s)" name="nombre" required>
+                
+                <label>Apellidos</label>
+                <input class="inputt" type="text" placeholder="Apellidos" name="apellidos" required>
+                
+                <label>CURP</label>
+                <input class="inputt" type="text" placeholder="AMCJ01..." name="curp" required>
+                
+                <div style="display: flex; gap: 20px;">
+                    <div style="flex: 1;">
+                        <label>Edad</label>
+                        <input class="inputt" type="number" placeholder="Años" name="edad" required>
+                    </div>
+                    <div style="flex: 1;">
+                        <label>Fecha de Nacimiento</label>
+                        <input class="inputt" type="date" name="fechanac" required>
+                    </div>
+                </div>
+
+                <label>Sexo</label>
+                <div style="margin-bottom: 20px;">
+                    <input type="radio" id="fem" name="sexo" value="Femenino" required> <label for="fem" style="display:inline;">Femenino</label>
+                    <input type="radio" id="masc" name="sexo" value="Masculino" required checked style="margin-left: 20px;"> <label for="masc" style="display:inline;">Masculino</label>
+                </div>
+
+                <label>Alergias</label>
+                <textarea rows="3" class="inputt" placeholder="Describa alergias..." name="alergias"></textarea>
+                
+                <hr>
+                
+                <label>Diagnóstico</label>
+                <textarea rows="4" class="inputt" placeholder="Detalle del diagnóstico..." name="diagnostico" required></textarea>
+                
+                <label>Medicamentos Recetados</label>
+                <textarea rows="3" class="inputt" placeholder="Paracetamol, etc..." name="medicamentos" required></textarea>
+                
+                <label>Dosis y Duración</label>
+                <textarea rows="3" class="inputt" placeholder="1 tableta cada 8 hrs..." name="dosis" required></textarea>
+            </fieldset>
+
+            <button type="submit" class="btn">Registrar Consulta</button>
+            <a href="menuPrincipal.html" class="btn" style="background: #95a5a6;">Cancelar</a>
+        </form>
+    </div>
+</body>
+</html>

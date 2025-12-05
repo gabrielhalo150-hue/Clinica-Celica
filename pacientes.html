@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Clínica Celica - Pacientes</title>
+    <link rel="icon" type="image/png" href="img/icono.png">
+    <link rel="stylesheet" type="text/css" href="css/estilo2.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-logo"><img src="img/icono.png" alt="Logo"><span>Clinica Celica</span></div>
+        <ul class="nav-links">
+            <li><a href="pacientes.html">Pacientes</a></li>
+            <li><a href="Medicos.html">Médicos</a></li>
+            <li><a href="ConsultaMedica.html">Consulta Médica</a></li>
+            <li><a href="ConsultaGeneral.html">Consulta General</a></li>
+            <li><a href="DiarioConsulta.html">Diario</a></li>
+            <li><a href="menuPrincipal.html" class="nav-home">🏠 Inicio</a></li>
+        </ul>
+    </nav>
+
+    <div class="contenido">
+        <p class="titulo">PACIENTES</p>
+        <p class="titulo3">Registro de Expediente Nuevo</p>
+        
+        <form action="" method="GET">
+            <fieldset>
+                <legend class="rec">Datos Personales</legend>
+                
+                <label>Número de Expediente</label>
+                <input class="inputt" type="text" placeholder="Generar o ingresar ID" name="expediente" required>
+                
+                <hr>
+                
+                <label>Nombre</label>
+                <input class="inputt" type="text" placeholder="Nombre(s)" name="nombre" required>
+                
+                <label>Apellidos</label>
+                <input class="inputt" type="text" placeholder="Apellidos" name="apellidos" required>
+                
+                <label>Dirección</label>
+                <input class="inputt" type="text" placeholder="Calle, Colonia, Ciudad" name="direccion" required>
+                
+                <label>Teléfono</label>
+                <input class="inputt" type="tel" placeholder="834..." name="telefono" required>
+                
+                <hr>
+                
+                <label>CURP</label>
+                <input class="inputt" type="text" placeholder="Clave CURP" name="curp" required>
+                
+                <div style="display: flex; gap: 20px;">
+                    <div style="flex: 1;">
+                        <label>Fecha de Nacimiento</label>
+                        <input class="inputt" type="date" name="fechaNacimiento" required>
+                    </div>
+                    <div style="flex: 1;">
+                        <label>Tipo de Sangre</label>
+                        <select class="inputt" name="tipoSangre">
+                            <option>O+</option> <option>O-</option>
+                            <option>A+</option> <option>A-</option>
+                            <option>B+</option> <option>B-</option>
+                            <option>AB+</option> <option>AB-</option>
+                        </select>
+                    </div>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn">Registrar Paciente</button>
+            <a href="menuPrincipal.html" class="btn" style="background: #95a5a6;">Cancelar</a>
+        </form>
+    </div>
+</body>
+</html>

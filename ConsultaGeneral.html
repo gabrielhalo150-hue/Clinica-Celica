@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Clínica Celica - Consulta General</title>
+    <link rel="icon" type="image/png" href="img/icono.png">
+    <link rel="stylesheet" type="text/css" href="css/estilo2.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-logo"><img src="img/icono.png" alt="Logo"><span>Clinica Celica</span></div>
+        <ul class="nav-links">
+            <li><a href="pacientes.html">Pacientes</a></li>
+            <li><a href="Medicos.html">Médicos</a></li>
+            <li><a href="ConsultaMedica.html">Consulta Médica</a></li>
+            <li><a href="ConsultaGeneral.html">Consulta General</a></li>
+            <li><a href="DiarioConsulta.html">Diario</a></li>
+            <li><a href="menuPrincipal.html" class="nav-home">🏠 Inicio</a></li>
+        </ul>
+    </nav>
+
+    <div class="contenido">
+        <p class="titulo">CONSULTA GENERAL</p>
+        <p class="titulo3">Información sobre el Paciente: Pre-consulta</p>
+        
+        <form action="" method="GET">
+            <fieldset>
+                <legend class="rec">Signos Vitales y Datos</legend>
+                
+                <div style="display: flex; gap: 20px;">
+                    <div style="flex: 1;">
+                        <label>ID Enfermera</label>
+                        <input class="inputt" type="text" name="idenfermera" required>
+                    </div>
+                    <div style="flex: 1;">
+                        <label>ID Médico Asignado</label>
+                        <input class="inputt" type="text" name="idMedico" required>
+                    </div>
+                </div>
+
+                <label>Expediente</label>
+                <input class="inputt" type="text" placeholder="Núm. Expediente" name="expediente" required>
+
+                <label>Pre-diagnóstico / Síntomas</label>
+                <textarea rows="3" class="inputt" placeholder="Tos, fiebre, dolor..." name="prediagnostico" required></textarea>
+
+                <hr>
+
+                <label>Nombre Completo</label>
+                <input class="inputt" type="text" placeholder="Nombre y Apellidos" name="nombre_completo" required>
+
+                <div style="display: flex; gap: 20px;">
+                    <div style="flex: 1;">
+                        <label>Temperatura (°C)</label>
+                        <input class="inputt" type="number" step="0.1" placeholder="36.5" name="temperatura" required>
+                    </div>
+                    <div style="flex: 1;">
+                        <label>Peso (KG)</label>
+                        <input class="inputt" type="number" step="0.1" placeholder="70" name="peso" required>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 20px;">
+                    <div style="flex: 1;">
+                        <label>Presión Arterial</label>
+                        <input class="inputt" type="text" placeholder="120/80" name="presionart" required>
+                    </div>
+                    <div style="flex: 1;">
+                        <label>Altura (M)</label>
+                        <input class="inputt" type="number" step="0.01" placeholder="1.70" name="altura" required>
+                    </div>
+                </div>
+            </fieldset>
+            
+            <button type="submit" class="btn">Guardar Datos</button>
+            <a href="menuPrincipal.html" class="btn" style="background: #95a5a6;">Cancelar</a>
+        </form>
+    </div>
+</body>
+</html>
